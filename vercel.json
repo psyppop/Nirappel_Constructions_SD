@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "Nirappel_MIS.html", "use": "@vercel/static" },
+    { "src": "api/**/*.js", "use": "@vercel/node" },
+    { "src": "manifest.webmanifest", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/api/(.*)", "dest": "/api/$1" },
+    { "src": "/manifest.webmanifest", "dest": "/manifest.webmanifest" },
+    { "src": "/(.*)", "dest": "/Nirappel_MIS.html" }
+  ]
+}

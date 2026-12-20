@@ -1,0 +1,8 @@
+{
+  "name": "Nirappel Constructions MIS",
+  "short_name": "Nirappel MIS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f5f9",
+  "theme_color": "#171c2d"
+}
