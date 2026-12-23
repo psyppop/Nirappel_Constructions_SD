@@ -382,6 +382,7 @@ tr.vr-pend td:first-child { border-left: 3px solid var(--bad); }
 }
 .landing-title { font-size: 28px; font-weight: 800; color: var(--ink); margin: 4px 0 6px; }
 .landing-sub { color: var(--mut); font-size: 15px; margin-bottom: 30px; }
+.field-label { display: block; text-align: left; color: var(--ink-2); font-size: 13px; font-weight: 650; }
 .role-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1429,7 +1430,11 @@ ensureStateDefaults();
 
 /* ---------- UI Session State ---------- */
 let appMode = "landing"; // "landing" | "admin" | "supervisor"
-try { const m = sessionStorage.getItem("nc-mode"); if (m === "admin" || m === "supervisor") appMode = m; } catch (e) {}
+try { if (sessionStorage.getItem("nc-mode") === "supervisor") appMode = "supervisor"; } catch (e) {}
+let adminAuthenticated = false;
+let adminLoginError = "";
+const adminLoginName = "Christo";
+const adminLoginPassword = "sassypig";
 let tab = "home";
 let siteSubTab = "updates";    // overview | updates | materials | labour | debris | vendor
 let activeSiteId = "";
@@ -1498,12 +1503,31 @@ const avColor = s => { let h = 0; const t = String(s || ""); for (let i = 0; i <
 const daysOpen = date => { const d = supervisorDate(date); const n = dayDiff(d, today()); return Number.isFinite(n) ? Math.max(0, n) : 0; };
 
 function setMode(m) {
+  if (m === "admin" && !adminAuthenticated) {
+    appMode = "admin-login";
+    adminLoginError = "";
+    render();
+    return;
+  }
   appMode = m;
   docOpen = false;
-  try { sessionStorage.setItem("nc-mode", m); } catch (e) {}
+  try { if (m === "supervisor") sessionStorage.setItem("nc-mode", m); else sessionStorage.removeItem("nc-mode"); } catch (e) {}
   if (m === "admin" && tab === "landing") tab = "home";
   render();
   window.scrollTo(0, 0);
+}
+function submitAdminLogin(event) {
+  event.preventDefault();
+  const username = $("#adminUsername")?.value || "";
+  const password = $("#adminPassword")?.value || "";
+  if (username !== adminLoginName || password !== adminLoginPassword) {
+    adminLoginError = "Username or password is incorrect.";
+    render();
+    return;
+  }
+  adminAuthenticated = true;
+  adminLoginError = "";
+  setMode("admin");
 }
 function go(t, sub) {
   tab = t;
@@ -1531,14 +1555,13 @@ function note(t, kind = "info") {
 }
 
 let cloudSaveTimer = 0;
-const cloudToken = () => { try { return sessionStorage.getItem("nc-cloud-token") || ""; } catch (e) { return ""; } };
 const save = () => {
   try {
     const old = localStorage.getItem("nc-dash");
     if (old) localStorage.setItem("nc-dash-autobackup-prev", old);
     if (appMode === "admin") {
       S.audit = S.audit || [];
-      S.audit.unshift({ at: new Date().toISOString(), user: currentUser()?.name || "Admin", action: "Dashboard data saved", detail: `Updated ${tab || "dashboard"}` });
+      S.audit.unshift({ at: new Date().toISOString(), user: adminLoginName, action: "Dashboard data saved", detail: `Updated ${tab || "dashboard"}` });
       S.audit = S.audit.slice(0, 500);
     }
     const snap = JSON.stringify(S);
@@ -1546,9 +1569,9 @@ const save = () => {
     localStorage.setItem("nc-dash-autobackup", snap);
     localStorage.setItem("nc-dash-autobackup-at", new Date().toISOString());
     clearTimeout(cloudSaveTimer);
-    if (cloudToken()) cloudSaveTimer = setTimeout(async () => {
+    cloudSaveTimer = setTimeout(async () => {
       try {
-        const response = await fetch("/api/state", { method: "PUT", headers: { "content-type": "application/json", authorization: `Bearer ${cloudToken()}` }, body: JSON.stringify({ data: S }) });
+        const response = await fetch("/api/state", { method: "PUT", headers: { "content-type": "application/json" }, body: JSON.stringify({ data: S }) });
         if (!response.ok) throw new Error("Cloud save failed");
       } catch (e) { console.error("Cloud save failed", e); note("Could not sync to the shared database. Your device backup is safe; check your connection.", "warn"); }
     }, 450);
@@ -1557,7 +1580,7 @@ const save = () => {
   }
 };
 function audit(action, detail = "") {
-  S.audit.unshift({ at: new Date().toISOString(), user: appMode === "supervisor" ? "Supervisor" : (currentUser()?.name || "Admin"), action, detail });
+  S.audit.unshift({ at: new Date().toISOString(), user: appMode === "supervisor" ? "Supervisor" : adminLoginName, action, detail });
   S.audit = S.audit.slice(0, 500);
 }
 function restoreAutoBackup() {
@@ -3341,6 +3364,27 @@ function vLanding() {
   </div>`;
 }
 
+function vAdminLogin() {
+  return `<div class="landing-wrap">
+    <div class="landing-card" style="max-width:460px">
+      <div class="landing-brand"><img src="${LOGO_SRC}" alt="Nirappel Constructions"><small>Building Dreams · Crafting Trust</small></div>
+      <div class="landing-title">Admin sign in</div>
+      <div class="landing-sub">Sign in to open the Admin Workspace.</div>
+      <form onsubmit="submitAdminLogin(event)">
+        <label class="field-label" for="adminUsername">Username</label>
+        <input id="adminUsername" name="username" autocomplete="username" required autofocus style="width:100%;margin:6px 0 16px">
+        <label class="field-label" for="adminPassword">Password</label>
+        <input id="adminPassword" name="password" type="password" autocomplete="current-password" required style="width:100%;margin:6px 0 12px">
+        ${adminLoginError ? `<p class="bad" role="alert">${esc(adminLoginError)}</p>` : ""}
+        <div class="flex" style="justify-content:flex-end;margin-top:18px">
+          <button type="button" class="ghost" onclick="setMode('landing')">Cancel</button>
+          <button type="submit">Sign in ${ic("arrow", "ic-sm")}</button>
+        </div>
+      </form>
+    </div>
+  </div>`;
+}
+
 /* =====================================================================
    2. SUPERVISOR PORTAL (Ultra-simple, zero financial data, auto spellcheck)
    ===================================================================== */
@@ -4531,6 +4575,10 @@ function render() {
     root.innerHTML = viewSafe(vLanding);
     return;
   }
+  if (appMode === "admin-login") {
+    root.innerHTML = viewSafe(vAdminLogin);
+    return;
+  }
   if (appMode === "supervisor") {
     root.innerHTML = viewSafe(vSupervisor);
     if (supState.mode === "msg" && supState.msgText) supPreviewMsg();
@@ -4551,24 +4599,20 @@ function render() {
   if (tab === "finance" && finSubTab === "bill") sug();
 }
 async function bootCloud() {
-  let token = cloudToken();
-  if (!token) {
-    token = prompt("Enter your workspace access code to connect to shared data:") || "";
-    if (token) { try { sessionStorage.setItem("nc-cloud-token", token); } catch (e) {} }
-  }
-  if (token) {
-    try {
-      const response = await fetch("/api/state", { headers: { authorization: `Bearer ${token}` } });
-      if (!response.ok) throw new Error("Could not connect to the shared database");
-      const result = await response.json();
-      if (result.data) {
-        S = Object.assign(S, result.data); ensureStateDefaults();
-        try { localStorage.setItem("nc-dash", JSON.stringify(S)); } catch (e) {}
-      } else {
-        const response = await fetch("/api/state", { method: "PUT", headers: { "content-type": "application/json", authorization: `Bearer ${token}` }, body: JSON.stringify({ data: S }) });
-        if (!response.ok) throw new Error("Could not initialize shared data");
-      }
-    } catch (e) { console.error(e); note("Shared database is unavailable. Changes are saved on this device until sync is restored.", "warn"); }
+  try {
+    const response = await fetch("/api/state");
+    if (!response.ok) throw new Error("Could not connect to the shared database");
+    const result = await response.json();
+    if (result.data) {
+      S = Object.assign(S, result.data); ensureStateDefaults();
+      try { localStorage.setItem("nc-dash", JSON.stringify(S)); } catch (e) {}
+    } else {
+      const response = await fetch("/api/state", { method: "PUT", headers: { "content-type": "application/json" }, body: JSON.stringify({ data: S }) });
+      if (!response.ok) throw new Error("Could not initialize shared data");
+    }
+  } catch (e) {
+    console.error(e);
+    note("Shared database is unavailable. Changes are saved on this device until sync is restored.", "warn");
   }
   render();
 }
@@ -4577,3 +4621,4 @@ bootCloud();
 </script>
 </body>
 </html>
+

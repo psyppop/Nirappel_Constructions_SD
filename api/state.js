@@ -1,11 +1,9 @@
 const SUPABASE_URL = process.env.SUPABASE_URL;
 const SERVICE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
-const ACCESS_KEY = process.env.APP_ACCESS_KEY;
 
 module.exports = async (req, res) => {
   res.setHeader("Cache-Control", "no-store");
   if (req.method !== "GET" && req.method !== "PUT") return res.status(405).json({ error: "Method not allowed" });
-  if (!ACCESS_KEY || req.headers.authorization !== `Bearer ${ACCESS_KEY}`) return res.status(401).json({ error: "Unauthorized" });
   if (!SUPABASE_URL || !SERVICE_KEY) return res.status(503).json({ error: "Database is not configured" });
 
   const endpoint = `${SUPABASE_URL.replace(/\/$/, "")}/rest/v1/app_state?id=eq.main`;
@@ -30,3 +28,4 @@ module.exports = async (req, res) => {
     return res.status(502).json({ error: "Database request failed" });
   }
 };
+

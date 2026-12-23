@@ -1,0 +1,3167 @@
+{
+  "app": "Nirappel Constructions",
+  "version": 2,
+  "exportedAt": "2026-12-17T06:49:35.986Z",
+  "data": {
+    "updates": [
+      {
+        "site": "Therelek",
+        "date": "2026-12-10",
+        "work": [
+          "Door dimensions confirmed."
+        ],
+        "labour": [
+          "Mason x 1",
+          "Helper x 1"
+        ],
+        "recv": [
+          "Bamboo scaffolding x 500 Nos"
+        ],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Request/order tiles.",
+          "Tie and secure the bamboo scaffolding."
+        ],
+        "md": 2,
+        "id": 45,
+        "added": "2026-12-10"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-10",
+        "work": [
+          "De-shuttering work carried out.",
+          "Cast concrete blocks removed for testing.",
+          "Curing work carried out."
+        ],
+        "labour": [
+          "Labourers x 1"
+        ],
+        "recv": [],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Shuttering work.",
+          "Steel reinforcement work for beams."
+        ],
+        "md": 1,
+        "id": 44,
+        "added": "2026-12-10"
+      },
+      {
+        "site": "Threlek Site",
+        "date": "2026-12-09",
+        "work": [
+          "Required plastering around the shutter door opening.",
+          "Brickwork carried out for the toilet masonry."
+        ],
+        "labour": [
+          "Labourers x 3",
+          "Mason x 1"
+        ],
+        "recv": [
+          "Nil"
+        ],
+        "need": [
+          "Bricks 200 Nos"
+        ],
+        "out": [
+          "Nil"
+        ],
+        "issues": [
+          "Awaiting confirmation of door dimensions."
+        ],
+        "plan": [
+          "Apply plaster to the toilet brickwork.",
+          "Arrange and install the required scaffolding."
+        ],
+        "md": 4,
+        "id": 43,
+        "added": "2026-12-10"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-09",
+        "work": [
+          "Shuttering work completed.",
+          "Concrete filling carried out.",
+          "Water purifier foundation work completed.",
+          "Pipe levelling and finishing completed, including plastering."
+        ],
+        "labour": [
+          "Labourers x 5",
+          "Mason x 1"
+        ],
+        "recv": [],
+        "need": [],
+        "out": [],
+        "issues": [
+          "Pending tile work."
+        ],
+        "plan": [
+          "Complete the pending tile work.",
+          "Apply plaster to the bathroom-side toilet brickwork masonry."
+        ],
+        "md": 6,
+        "id": 42,
+        "added": "2026-12-10"
+      },
+      {
+        "site": "Threlek Site",
+        "date": "2026-12-08",
+        "work": [
+          "Materials brought to the site.",
+          "Entire work area cleared.",
+          "Breaking work carried out."
+        ],
+        "labour": [
+          "Helper × 3, full day",
+          "Mason × 1, full day"
+        ],
+        "recv": [
+          "Bricks – 400 Nos"
+        ],
+        "need": [
+          "Scaffolding – 500 Nos"
+        ],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Continue breaking work.",
+          "Place order for scaffolding."
+        ],
+        "md": 0,
+        "id": 41,
+        "added": "2026-12-08"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-08",
+        "work": [
+          "BrickWork"
+        ],
+        "labour": [
+          "Helper x 2, full day",
+          "Mason x 1, full day"
+        ],
+        "recv": [
+          "Bricks - 400 nos"
+        ],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Stuttering Work"
+        ],
+        "md": 3,
+        "id": 40,
+        "added": "2026-12-08"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-07",
+        "work": [],
+        "labour": [
+          "Helper x 2",
+          "Mason x 1"
+        ],
+        "recv": [],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Brick Work"
+        ],
+        "md": 3,
+        "id": 39,
+        "added": "2026-12-07"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-06",
+        "work": [],
+        "labour": [
+          "Helper x 2"
+        ],
+        "recv": [],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Brick Work"
+        ],
+        "md": 2,
+        "id": 38,
+        "added": "2026-12-07"
+      },
+      {
+        "site": "Karmoyog UG Tank",
+        "date": "2026-12-07",
+        "work": [],
+        "labour": [],
+        "recv": [
+          "Crushed Sand 1 Brass"
+        ],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [],
+        "md": 0,
+        "id": 37,
+        "added": "2026-12-07"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-05",
+        "work": [],
+        "labour": [
+          "Helper x 2",
+          "Mason x 1"
+        ],
+        "recv": [
+          "Giri and Shuttering Team - 1 Nos"
+        ],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Dsantring  & brick work"
+        ],
+        "md": 3,
+        "id": 36,
+        "added": "2026-12-07"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-04",
+        "work": [],
+        "labour": [
+          "Helper x 3"
+        ],
+        "recv": [],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Centring work for column & brick work"
+        ],
+        "md": 3,
+        "id": 34,
+        "added": "2026-12-07"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-04",
+        "work": [],
+        "labour": [
+          "Helper x 2",
+          "Mason x 1"
+        ],
+        "recv": [],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "centring work for column & brick work"
+        ],
+        "md": 3,
+        "id": 33,
+        "added": "2026-12-04"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-03",
+        "work": [],
+        "labour": [
+          "Helper x 2",
+          "Mason x 1"
+        ],
+        "recv": [],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "brick work"
+        ],
+        "md": 3,
+        "id": 32,
+        "added": "2026-12-04"
+      },
+      {
+        "work": [],
+        "labour": [],
+        "recv": [],
+        "need": [],
+        "out": [
+          "Rubble, 1 trucks"
+        ],
+        "issues": [],
+        "plan": [],
+        "md": 0,
+        "date": "2026-12-02",
+        "site": "Karmoyog UG Tank",
+        "added": "2026-12-02",
+        "id": 31
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-02",
+        "work": [],
+        "labour": [
+          "Helper x 3"
+        ],
+        "recv": [
+          "Bricks - 1000 Nos"
+        ],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Brick Work and Stuttering"
+        ],
+        "md": 3,
+        "id": 30,
+        "added": "2026-12-02"
+      },
+      {
+        "site": "Karmoyog UG Tank",
+        "date": "2026-11-29",
+        "work": [],
+        "labour": [
+          "Helper x 8, full day"
+        ],
+        "recv": [],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Excavation and clearing"
+        ],
+        "md": 8,
+        "id": 29,
+        "added": "2026-11-29"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-29",
+        "work": [
+          "Beam casting at bathroom area",
+          "3\" brick work"
+        ],
+        "labour": [
+          "Helper x 2, full day",
+          "Mason x 1,full day"
+        ],
+        "recv": [],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Curing on slab"
+        ],
+        "md": 3,
+        "id": 28,
+        "added": "2026-11-29"
+      },
+      {
+        "site": "Esmech Chamber Work",
+        "date": "2026-11-23",
+        "work": [],
+        "labour": [
+          "Helper x 4,full day",
+          "Mason x 1,full day"
+        ],
+        "recv": [
+          "Pipe and fittings - 1 nos",
+          "cement - 1 bag",
+          "sand - 7 bags"
+        ],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [],
+        "md": 5,
+        "id": 26,
+        "added": "2026-11-28"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-28",
+        "work": [
+          "slab & beam casting at bathroom area"
+        ],
+        "labour": [
+          "Helper x 7, Full day"
+        ],
+        "recv": [
+          "metal - 2 brass",
+          "crush sand -2 brass",
+          "cement -15 bag",
+          "steel  -470 kg",
+          "Stuttering Work - 1 no"
+        ],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Beam casting & Curing on slab"
+        ],
+        "md": 7,
+        "id": 25,
+        "added": "2026-11-28"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-15",
+        "work": [
+          "PCC at bathroom area"
+        ],
+        "labour": [
+          "Helper x 6, full day"
+        ],
+        "recv": [],
+        "need": [
+          "Clay Pipes ( 11 Pieces )"
+        ],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Curing Work"
+        ],
+        "md": 6,
+        "id": 22,
+        "added": "2026-11-15"
+      },
+      {
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-15",
+        "work": [
+          "plastering at Terrace"
+        ],
+        "labour": [
+          "Helper x 2,full day",
+          "Mason x 1,full day"
+        ],
+        "recv": [
+          "Cement 1.5 Bags"
+        ],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Curing Work"
+        ],
+        "md": 3,
+        "id": 21,
+        "added": "2026-11-15"
+      },
+      {
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-14",
+        "work": [
+          "Hacking of Plaster",
+          "Wall Bottom Breaking and Waterproofing"
+        ],
+        "labour": [
+          "Helper x 2, full day"
+        ],
+        "recv": [
+          "Flickering Machine 1 Nos",
+          "Cement Admixture 10 Nos"
+        ],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Plastering on Terrace"
+        ],
+        "md": 2,
+        "id": 20,
+        "added": "2026-11-15"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-14",
+        "work": [
+          "Compaction of Soling in Bathroom Area"
+        ],
+        "labour": [
+          "Helper x 2, full day"
+        ],
+        "recv": [
+          "crush sand  2 brass",
+          "matal stone 2 brass",
+          "cement 15 bag",
+          "Chemical Admixture 1 Nos"
+        ],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "PCC at Bathroom Area"
+        ],
+        "md": 2,
+        "id": 19,
+        "added": "2026-11-15"
+      },
+      {
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-13",
+        "work": [],
+        "labour": [
+          "Helper x 2, full day",
+          "Mason x 1, full day"
+        ],
+        "recv": [],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Plastering Work on Terrace"
+        ],
+        "md": 3,
+        "id": 18,
+        "added": "2026-11-15"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-13",
+        "work": [
+          "Compaction of soling at bathroom area",
+          "soling stone shifting"
+        ],
+        "labour": [
+          "Helper x 2, full day"
+        ],
+        "recv": [],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Compaction"
+        ],
+        "md": 2,
+        "id": 17,
+        "added": "2026-11-15"
+      },
+      {
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-12",
+        "work": [],
+        "labour": [
+          "Helper x 4, full day",
+          "Mason x 1, full day"
+        ],
+        "recv": [
+          "cement  - 3 bag",
+          "sand- 25 bag"
+        ],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Plastering Work on Terrace"
+        ],
+        "md": 5,
+        "id": 16,
+        "added": "2026-11-12"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-12",
+        "work": [],
+        "labour": [
+          "Helper x 2, full day"
+        ],
+        "recv": [],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "soling at bathroom area"
+        ],
+        "md": 2,
+        "id": 15,
+        "added": "2026-11-12"
+      },
+      {
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-11",
+        "work": [],
+        "labour": [
+          "Helper x 2, full day",
+          "Mason x 1, full day"
+        ],
+        "recv": [
+          "cement 1 bag,"
+        ],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Plastering Work at Terrace"
+        ],
+        "md": 3,
+        "id": 14,
+        "added": "2026-11-11"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-11",
+        "work": [],
+        "labour": [
+          "Helper x 3, full day"
+        ],
+        "recv": [
+          "cement 1 bag, chicken mesh"
+        ],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Soling at bathroom area"
+        ],
+        "md": 3,
+        "id": 13,
+        "added": "2026-11-11"
+      },
+      {
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-10",
+        "work": [
+          "Breaking of Old Plaster"
+        ],
+        "labour": [
+          "Helper x 1, full day"
+        ],
+        "recv": [
+          "cement 2 bags",
+          "sand 25 bags"
+        ],
+        "need": [],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Plastering Work on Terrace"
+        ],
+        "md": 1,
+        "id": 12,
+        "added": "2026-11-10"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-10",
+        "work": [
+          "Soling Started"
+        ],
+        "labour": [
+          "Helper x 5, full day"
+        ],
+        "recv": [],
+        "need": [],
+        "out": [
+          "Rubble 1 trucks"
+        ],
+        "issues": [],
+        "plan": [
+          "Soling Work at bathroom area"
+        ],
+        "md": 5,
+        "id": 11,
+        "added": "2026-11-10"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-09",
+        "work": [
+          "Excavation done on trench side",
+          "Footing 1 breaking work"
+        ],
+        "labour": [
+          "Helper x 4, full day"
+        ],
+        "recv": [
+          "soling stone 6brass"
+        ],
+        "need": [
+          "Clay Pipes ( 11 Pieces )"
+        ],
+        "out": [],
+        "issues": [],
+        "plan": [
+          "Breaking of existing footing"
+        ],
+        "md": 4,
+        "id": 9,
+        "added": "2026-11-10"
+      },
+      {
+        "site": "Esmech Ground Floor",
+        "date": "7/11",
+        "work": [
+          "Excavation done on trench side",
+          "Footing 1 breaking work"
+        ],
+        "labour": [
+          "Helper x 2, full day"
+        ],
+        "recv": [],
+        "need": [
+          "Clay Pipes ( 11 Pieces )"
+        ],
+        "issues": [],
+        "plan": [
+          "Breaking of existing footing"
+        ],
+        "md": 2,
+        "id": 1,
+        "added": "2026-11-07"
+      }
+    ],
+    "issues": [
+      {
+        "id": 1796904059669.8787,
+        "site": "Esmech Ground Floor",
+        "text": "Pending tile work.",
+        "date": "2026-12-09",
+        "open": true
+      },
+      {
+        "id": 1796904158670.1885,
+        "site": "Threlek Site",
+        "text": "Awaiting confirmation of door dimensions.",
+        "date": "2026-12-09",
+        "open": true
+      }
+    ],
+    "needs": [
+      {
+        "id": 1794058245648.4941,
+        "site": "Esmech Ground Floor",
+        "text": "Clay Pipes ( 11 Pieces )",
+        "date": "7/11",
+        "done": true
+      },
+      {
+        "id": 1794316914755.957,
+        "site": "Esmech Ground Floor",
+        "text": "Clay Pipes ( 11 Pieces )",
+        "date": "2026-11-09",
+        "done": true
+      },
+      {
+        "id": 1794317697315.886,
+        "site": "Esmech Ground Floor",
+        "text": "Clay Pipes ( 11 Pieces )",
+        "date": "2026-11-09",
+        "done": false
+      },
+      {
+        "id": 1794770500375.8154,
+        "site": "Esmech Ground Floor",
+        "text": "Clay Pipes ( 11 Pieces )",
+        "date": "2026-11-15",
+        "done": false
+      },
+      {
+        "id": 1796741772150.1892,
+        "site": "Threlek Site",
+        "text": "Scaffolding – 500 Nos",
+        "date": "2026-12-08",
+        "done": false
+      },
+      {
+        "id": 1796904158670.4607,
+        "site": "Threlek Site",
+        "text": "Bricks 200 Nos",
+        "date": "2026-12-09",
+        "done": false
+      }
+    ],
+    "quotes": [
+      {
+        "id": 1,
+        "client": "Esmech Equipment Pvt. Ltd.\t\t\t\t\t Plot No. A 254-259 & A-283, Road No. 30 A\t\t\t\t\t Wagle Industrial Estate\t\t\t\t\t Thane - 400604",
+        "project": "Esmech Ground Floor",
+        "gst": true,
+        "items": [
+          {
+            "d": "COMPLETE CIVIL CONSTRUCTION WORK (EXCAVATION TO PLASTERING)\nComplete civil construction work charged on built-up area in sq. ft. as one head, including demolition of existing structure and removal of the broken tie beam for recasting, excavation up to hard strata, soling & PCC (M7.5) base / plinth, footings, tie beams and 125 mm thick slab cast together, M30 grade concrete casting of plinth, columns & beams with steel reinforcement and casting labour, brickwork in 9\" and 6\" brick walls with labour, internal & external plastering with labour, and shifting of debris / rubbish from site, all complete.",
+            "q": 307.5,
+            "u": "SQ. FT.",
+            "r": 2500,
+            "costRate": 1875,
+            "costSource": "Assumed 25% below selling rate"
+          },
+          {
+            "d": "WALL TILES\nProviding & fixing tiles on walls with labour, basic rate of tile considered Rs. 45/- per sq. ft.; any difference in tile rate shall be charged extra / adjusted as per actual.",
+            "q": 1356,
+            "u": "SQ. FT.",
+            "r": 55,
+            "costRate": 41.25,
+            "costSource": "Assumed 25% below selling rate"
+          },
+          {
+            "d": "GRANITE PATTI - MAIN DOOR\nProviding & fixing granite patti at main door including labour, cutting, polishing and fixing, all complete.                                                                                                                                                              Granite costing upto Rs.200 per Sq.Ft",
+            "q": 44,
+            "u": "R. FT.",
+            "r": 350,
+            "costRate": 262.5,
+            "costSource": "Assumed 25% below selling rate"
+          },
+          {
+            "d": "MARBLE PATTI FOR WINDOWS\nProviding & fixing marble patti for windows including labour, cutting, polishing and fixing, all complete.                                                                                                                                                                            Green Marble to be fixed costing upto Rs.75 per Sq.Ft",
+            "q": 72,
+            "u": "R. FT.",
+            "r": 120,
+            "costRate": 90,
+            "costSource": "Assumed 25% below selling rate"
+          },
+          {
+            "d": "FLOORING\nProviding & laying flooring including labour, bedding and finishing, all complete. Assuming the cost to be Rs.45 per Sq.Ft",
+            "q": 307.5,
+            "u": "SQ. FT.",
+            "r": 105,
+            "costRate": 78.75,
+            "costSource": "Assumed 25% below selling rate"
+          },
+          {
+            "d": "DEBRI REMOVAL\nProviding & laying flooring including labour, bedding and finishing, all complete.",
+            "q": 8,
+            "u": "TRIPS",
+            "r": 3500,
+            "costRate": 2625,
+            "costSource": "Assumed 25% below selling rate"
+          }
+        ],
+        "date": "2026-11-10",
+        "targetMargin": 25,
+        "editedAt": "2026-12-04T20:21:09.578Z"
+      },
+      {
+        "id": 2,
+        "client": "Esmech Equipment Pvt. Ltd.\t Plot No. A 254-259 & A-283, Road No. 30 A\t Wagle Industrial Estate\t Thane - 400604\t",
+        "project": "Esmech Terrace Tank Plastering",
+        "gst": true,
+        "items": [
+          {
+            "d": "TANK PLASTERING WORK – 403 SQ. FT. @ RS. 100 PER SQ. FT.\nProviding and applying plaster to the tank surfaces including surface preparation and finishing work. Rate includes material and labour.",
+            "q": 403,
+            "u": "Sq. Ft.",
+            "r": 100,
+            "costRate": 75
+          },
+          {
+            "d": "DEBRIS REMOVAL\nShifting and disposal of construction debris generated during the work.",
+            "q": 1,
+            "u": "Job",
+            "r": 4000,
+            "costRate": 3000
+          },
+          {
+            "d": "WATERPROOFING WORK\nProviding and applying waterproofing treatment to the tank surfaces including necessary surface preparation and finishing work.",
+            "q": 1,
+            "u": "Job",
+            "r": 4000,
+            "costRate": 3000
+          }
+        ],
+        "date": "2026-11-18",
+        "targetMargin": 25
+      },
+      {
+        "id": 3,
+        "client": "Karmoyog CHS Lts",
+        "project": "Karmoyog UG Tank",
+        "gst": false,
+        "items": [
+          {
+            "d": "Water Tank Replacement Work – \nRemoval Of Existing Water Tank And Installation Of New 5,000 Litre RCC Water Tank And Refitting Of Existing Motor, Including All Necessary Fixing And Allied Work.",
+            "q": 5000,
+            "u": "Liters",
+            "r": 36,
+            "costRate": 27,
+            "costSource": "Assumed 25% below selling rate"
+          },
+          {
+            "d": "MS Tank Lid Fabrication And Fixing Work \nFabrication And Installation Of MS Tank Lid For Water Tank, Size 2 Ft. X 2 Ft., Including Material And Fitting.",
+            "q": 1,
+            "u": "LumSum",
+            "r": 8000,
+            "costRate": 6000,
+            "costSource": "Assumed 25% below selling rate"
+          }
+        ],
+        "date": "2026-11-29",
+        "targetMargin": 25
+      },
+      {
+        "id": 4,
+        "client": "Therelek Furnaces Private Limited A/131, Road No. 23 Wagle Industrial Estate Thane - 400604",
+        "project": "",
+        "gst": true,
+        "items": [
+          {
+            "d": "SCAFFOLDING WORK\nProviding, erecting and dismantling scaffolding required to safely access the work areas and carry out the proposed work. Rate includes material and labour.",
+            "q": 4225,
+            "u": "SQ. FT.",
+            "r": 5,
+            "costRate": 3.75
+          },
+          {
+            "d": "DISTEMPER PAINTING WORK\nPreparing the surfaces and applying distemper paint to the specified areas to provide a neat and uniform finish. Rate includes material and labour.",
+            "q": 4225,
+            "u": "SQ. FT.",
+            "r": 16,
+            "costRate": 12
+          },
+          {
+            "d": "PLUMBING WORK – TWO BATHROOMS AND SEWAGE LINE\nCarrying out the required plumbing work for both bathrooms, including the necessary sewage line connections and related fittings. Rate includes material and labour.",
+            "q": 1,
+            "u": "LS",
+            "r": 55000,
+            "costRate": 41250
+          },
+          {
+            "d": "BRICKWORK WITH PLASTERING\nLaying brickwork as per the required dimensions and applying plaster on both sides of the constructed wall. Rate includes material and labour.",
+            "q": 200,
+            "u": "SQ. FT.",
+            "r": 250,
+            "costRate": 187.5
+          }
+        ],
+        "date": "2026-12-08",
+        "targetMargin": 25
+      }
+    ],
+    "bills": [
+      {
+        "id": 8,
+        "q": 1,
+        "client": "Esmech Equipment Pvt. Ltd.\t\t\t\t\t Plot No. A 254-259 & A-283, Road No. 30 A\t\t\t\t\t Wagle Industrial Estate\t\t\t\t\t Thane - 400604",
+        "project": "Esmech Ground Floor",
+        "type": "Stage-wise (%)",
+        "amt": 250650,
+        "date": "2026-11-28",
+        "days": 15,
+        "due": "2026-12-13",
+        "workOrder": "THANE/26-27/0001",
+        "workOrderDate": "2026-11-09",
+        "items": [
+          {
+            "d": "COMPLETE CIVIL CONSTRUCTION WORK (EXCAVATION TO PLASTERING)Complete civil construction work charged on built-up area in sq. ft. as one head, including demolition of existing structure and removal of the broken tie beam for recasting, excavation up to hard strata, soling & PCC (M7.5) base / plinth, footings, tie beams and 125 mm thick slab cast together, M30 grade concrete casting of plinth, columns & beams with steel reinforcement and casting labour, brickwork in 9\" and 6\" brick walls with labour, internal & external plastering with labour, and shifting of debris / rubbish from site, all complete.",
+            "q": 307.5,
+            "u": "SQ. FT.",
+            "r": 2500
+          },
+          {
+            "d": "WALL TILESProviding & fixing tiles on walls with labour, basic rate of tile considered Rs. 45/- per sq. ft.; any difference in tile rate shall be charged extra / adjusted as per actual.",
+            "q": 1356,
+            "u": "SQ. FT.",
+            "r": 100
+          },
+          {
+            "d": "GRANITE PATTI - MAIN DOORProviding & fixing granite patti at main door including labour, cutting, polishing and fixing, all complete.                                                                                                                                                              Granite costing upto Rs.200 per Sq.Ft",
+            "q": 44,
+            "u": "R. FT.",
+            "r": 350
+          },
+          {
+            "d": "MARBLE PATTI FOR WINDOWSProviding & fixing marble patti for windows including labour, cutting, polishing and fixing, all complete.                                                                                                                                                                            Green Marble to be fixed costing upto Rs.75 per Sq.Ft",
+            "q": 72,
+            "u": "R. FT.",
+            "r": 120
+          },
+          {
+            "d": "FLOORINGProviding & laying flooring including labour, bedding and finishing, all complete.",
+            "q": 307.5,
+            "u": "SQ. FT.",
+            "r": 150
+          },
+          {
+            "d": "DEBRI REMOVALProviding & laying flooring including labour, bedding and finishing, all complete.",
+            "q": 8,
+            "u": "TRIPS",
+            "r": 3500
+          }
+        ],
+        "gst": true,
+        "clientAddress": "H B Esmech Pvt. Ltd\t\t\t\t\t Plot No. A 254-259 & A-283, Road No. 30 A\t\t\t\t\t Wagle Industrial Estate\t\t\t\t\t Thane - 400604\t\t\t\t\t",
+        "clientGstin": "27AABCH2078R1Z1",
+        "contact": ""
+      },
+      {
+        "id": 9,
+        "q": 2,
+        "client": "Esmech Equipment Pvt. Ltd.\t Plot No. A 254-259 & A-283, Road No. 30 A\t Wagle Industrial Estate\t Thane - 400604\t",
+        "project": "Esmech Terrace Tank Plastering",
+        "type": "Full amount",
+        "amt": 56994,
+        "date": "2026-11-28",
+        "days": 15,
+        "due": "2026-12-13",
+        "workOrder": "THANE/26-27/0002",
+        "workOrderDate": "2026-11-23",
+        "items": [
+          {
+            "d": "TANK PLASTERING WORK – 403 SQ. FT. @ RS. 100 PER SQ. FT.\nProviding and applying plaster to the tank surfaces including surface preparation and finishing work. Rate includes material and labour.",
+            "q": 403,
+            "u": "Sq. Ft.",
+            "r": 100,
+            "costRate": 75
+          },
+          {
+            "d": "DEBRIS REMOVAL\nShifting and disposal of construction debris generated during the work.",
+            "q": 1,
+            "u": "Job",
+            "r": 4000,
+            "costRate": 3000
+          },
+          {
+            "d": "WATERPROOFING WORK\nProviding and applying waterproofing treatment to the tank surfaces including necessary surface preparation and finishing work.",
+            "q": 1,
+            "u": "Job",
+            "r": 4000,
+            "costRate": 3000
+          }
+        ],
+        "gst": true,
+        "clientAddress": "H B Esmech Pvt. Ltd\t\t\t\t\t Plot No. A 254-259 & A-283, Road No. 30 A\t\t\t\t\t Wagle Industrial Estate\t\t\t\t\t Thane - 400604\t\t\t\t\t",
+        "clientGstin": "27AABCH2078R1Z1",
+        "contact": ""
+      },
+      {
+        "id": 10,
+        "q": 3,
+        "client": "Karmoyog CHS Lts",
+        "project": "Karmoyog UG Tank",
+        "type": "Full amount",
+        "amt": 50000,
+        "date": "2026-11-27",
+        "days": 15,
+        "due": "2026-12-12",
+        "workOrder": "",
+        "workOrderDate": "",
+        "items": [
+          {
+            "d": "Water Tank Replacement Work – \nRemoval Of Existing Water Tank And Installation Of New 5,000 Litre RCC Water Tank And Refitting Of Existing Motor, Including All Necessary Fixing And Allied Work.",
+            "q": 5000,
+            "u": "Liters",
+            "r": 36,
+            "costRate": 27,
+            "costSource": "Assumed 25% below selling rate"
+          },
+          {
+            "d": "MS Tank Lid Fabrication And Fixing Work \nFabrication And Installation Of MS Tank Lid For Water Tank, Size 2 Ft. X 2 Ft., Including Material And Fitting.",
+            "q": 1,
+            "u": "LumSum",
+            "r": 8000,
+            "costRate": 6000,
+            "costSource": "Assumed 25% below selling rate"
+          }
+        ],
+        "gst": false,
+        "clientAddress": "",
+        "clientGstin": "",
+        "contact": ""
+      },
+      {
+        "id": 11,
+        "q": 3,
+        "client": "Karmoyog CHS Lts",
+        "project": "Karmoyog UG Tank",
+        "type": "Full amount",
+        "amt": 50000,
+        "date": "2026-12-02",
+        "days": 15,
+        "due": "2026-12-17",
+        "workOrder": "",
+        "workOrderDate": "",
+        "items": [
+          {
+            "d": "Water Tank Replacement Work – \nRemoval Of Existing Water Tank And Installation Of New 5,000 Litre RCC Water Tank And Refitting Of Existing Motor, Including All Necessary Fixing And Allied Work.",
+            "q": 5000,
+            "u": "Liters",
+            "r": 36,
+            "costRate": 27,
+            "costSource": "Assumed 25% below selling rate"
+          },
+          {
+            "d": "MS Tank Lid Fabrication And Fixing Work \nFabrication And Installation Of MS Tank Lid For Water Tank, Size 2 Ft. X 2 Ft., Including Material And Fitting.",
+            "q": 1,
+            "u": "LumSum",
+            "r": 8000,
+            "costRate": 6000,
+            "costSource": "Assumed 25% below selling rate"
+          }
+        ],
+        "gst": false,
+        "clientAddress": "",
+        "clientGstin": "",
+        "contact": ""
+      }
+    ],
+    "pays": [
+      {
+        "id": 5,
+        "bill": 10,
+        "amt": 50000,
+        "date": "2026-11-29",
+        "mode": "Cheque",
+        "reference": ""
+      },
+      {
+        "id": 6,
+        "bill": 11,
+        "amt": 50000,
+        "date": "2026-12-02",
+        "mode": "Cheque",
+        "reference": ""
+      },
+      {
+        "id": 7,
+        "bill": 8,
+        "amt": 250650,
+        "date": "2026-12-03",
+        "mode": "Cheque",
+        "reference": "311262"
+      },
+      {
+        "id": 8,
+        "bill": 9,
+        "amt": 56994,
+        "date": "2026-12-03",
+        "mode": "Cheque",
+        "reference": "311262"
+      }
+    ],
+    "costs": [],
+    "targetMargin": 25,
+    "rate": 1,
+    "users": [
+      {
+        "id": 1,
+        "name": "Administrator",
+        "role": "Admin"
+      },
+      {
+        "id": 1794059938893,
+        "name": "Gujju",
+        "role": "Admin"
+      }
+    ],
+    "currentUser": 1794059938893,
+    "audit": [
+      {
+        "at": "2026-12-10T12:11:18.334Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "Kismat Ali Timber Mart: Bamboo scaffolding x Rs. 4,500 via Cash"
+      },
+      {
+        "at": "2026-12-10T12:03:21.385Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "J C Traders: Bricks Rs. 4,000 via Cash"
+      },
+      {
+        "at": "2026-12-08T14:51:59.917Z",
+        "user": "Gujju",
+        "action": "Site added",
+        "detail": "Threlek Site"
+      },
+      {
+        "at": "2026-12-08T14:51:30.311Z",
+        "user": "Gujju",
+        "action": "Quotation created",
+        "detail": "Therelek Furnaces Private Limited A/131, Road No. 23 Wagle Industrial Estate Thane - 400604"
+      },
+      {
+        "at": "2026-12-08T14:43:04.096Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "J C Traders: Bricks Rs. 4,000 via Cash"
+      },
+      {
+        "at": "2026-12-08T14:35:14.597Z",
+        "user": "Gujju",
+        "action": "Purchase order created",
+        "detail": "J C Traders: 2 line(s)"
+      },
+      {
+        "at": "2026-12-08T14:35:14.597Z",
+        "user": "Gujju",
+        "action": "Purchase order created",
+        "detail": "G M Traders: 1 line(s)"
+      },
+      {
+        "at": "2026-12-08T10:39:57.881Z",
+        "user": "Gujju",
+        "action": "Delivery matched",
+        "detail": "NC/PO/26-27/001: Bricks 1000 Nos"
+      },
+      {
+        "at": "2026-12-08T10:39:56.731Z",
+        "user": "Gujju",
+        "action": "Delivery matched",
+        "detail": "NC/PO/26-27/001: cement 15 bag"
+      },
+      {
+        "at": "2026-12-08T10:39:55.635Z",
+        "user": "Gujju",
+        "action": "Delivery matched",
+        "detail": "NC/PO/26-27/001: crush sand 2 brass"
+      },
+      {
+        "at": "2026-12-08T10:39:11.038Z",
+        "user": "Gujju",
+        "action": "Purchase order created",
+        "detail": "J C Traders: 3 line(s)"
+      },
+      {
+        "at": "2026-12-07T04:48:00.326Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "G M Traders: soling stone Rs. 10,800 via Cash"
+      },
+      {
+        "at": "2026-12-07T04:47:54.689Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "G M Traders: matal stone Rs. 6,600 via Cash"
+      },
+      {
+        "at": "2026-12-07T04:47:50.987Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "G M Traders: crush sand Rs. 7,600 via Cash"
+      },
+      {
+        "at": "2026-12-07T04:47:46.886Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "G M Traders: crush sand Rs. 7,600 via Cash"
+      },
+      {
+        "at": "2026-12-07T04:47:42.663Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "G M Traders: metal Rs. 6,600 via Cash"
+      },
+      {
+        "at": "2026-12-07T04:47:33.902Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "Giri & Co: Giri and Shuttering Team Rs. 10,000 via Cash"
+      },
+      {
+        "at": "2026-12-07T04:47:29.236Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "G M Traders: Crushed Sand Rs. 3,800 via Cash"
+      },
+      {
+        "at": "2026-12-04T20:21:09.578Z",
+        "user": "Gujju",
+        "action": "Quotation edited",
+        "detail": "Q-1"
+      },
+      {
+        "at": "2026-12-04T20:08:54.080Z",
+        "user": "Gujju",
+        "action": "Payment received",
+        "detail": "B-9: 56994"
+      },
+      {
+        "at": "2026-12-04T20:06:50.916Z",
+        "user": "Gujju",
+        "action": "Payment received",
+        "detail": "B-8: 250650"
+      },
+      {
+        "at": "2026-12-04T20:05:28.518Z",
+        "user": "Gujju",
+        "action": "Bill edited",
+        "detail": "B-8"
+      },
+      {
+        "at": "2026-12-04T19:57:07.502Z",
+        "user": "Gujju",
+        "action": "Site status changed",
+        "detail": "Esmech Chamber Work: Completed"
+      },
+      {
+        "at": "2026-12-04T11:28:03.943Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "J C Traders: cement Rs. 550 via Cash"
+      },
+      {
+        "at": "2026-12-04T11:24:29.439Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "Roopam: Pipe and fittings Rs. 1,400 via Cash"
+      },
+      {
+        "at": "2026-12-04T11:21:51.993Z",
+        "user": "Gujju",
+        "action": "Site status changed",
+        "detail": "Esmech Chamber Work: Ongoing"
+      },
+      {
+        "at": "2026-12-02T12:14:05.042Z",
+        "user": "Gujju",
+        "action": "Payment received",
+        "detail": "B-11: 50000"
+      },
+      {
+        "at": "2026-12-02T12:13:52.359Z",
+        "user": "Gujju",
+        "action": "Bill created",
+        "detail": "B-11 / WO "
+      },
+      {
+        "at": "2026-12-02T12:12:40.884Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "J C Traders: sand Rs. 2,500 via Cash"
+      },
+      {
+        "at": "2026-12-02T12:11:26.967Z",
+        "user": "Gujju",
+        "action": "Supervisor message read",
+        "detail": "Karmoyog UG Tank: 0 labour, 0 material, 1 debris"
+      },
+      {
+        "at": "2026-12-02T12:10:31.384Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "No vendor: Bricks Rs. 16,000 via UPI"
+      },
+      {
+        "at": "2026-12-02T12:05:56.490Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "J C Traders: cement Rs. 1,200 via Cash"
+      },
+      {
+        "at": "2026-12-02T12:05:34.490Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "J C Traders: cement Rs. 400 via Cash"
+      },
+      {
+        "at": "2026-12-02T12:05:26.335Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "J C Traders: sand Rs. 770 via Cash"
+      },
+      {
+        "at": "2026-12-02T12:05:15.722Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "J C Traders: cement Rs. 6,000 via Cash"
+      },
+      {
+        "at": "2026-11-30T15:03:12.480Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "J C Traders: Cement Rs. 600 via Cash"
+      },
+      {
+        "at": "2026-11-30T15:03:00.125Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "J C Traders: cement Rs. 6,000 via Cash"
+      },
+      {
+        "at": "2026-11-30T15:02:45.905Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "J C Traders: sand Rs. 2,500 via Cash"
+      },
+      {
+        "at": "2026-11-30T15:02:31.414Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "J C Traders: cement Rs. 800 via Cash"
+      },
+      {
+        "at": "2026-11-29T21:08:34.851Z",
+        "user": "Gujju",
+        "action": "Receipt edited",
+        "detail": "R-5"
+      },
+      {
+        "at": "2026-11-29T21:04:28.784Z",
+        "user": "Gujju",
+        "action": "Receipt edited",
+        "detail": "R-5"
+      },
+      {
+        "at": "2026-11-29T21:04:17.699Z",
+        "user": "Gujju",
+        "action": "Receipt edited",
+        "detail": "R-5"
+      },
+      {
+        "at": "2026-11-29T21:04:12.676Z",
+        "user": "Gujju",
+        "action": "Payment received",
+        "detail": "B-10: 50000"
+      },
+      {
+        "at": "2026-11-29T21:02:30.933Z",
+        "user": "Gujju",
+        "action": "Bill created",
+        "detail": "B-10 / WO "
+      },
+      {
+        "at": "2026-11-29T20:59:27.812Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "Hindustan Steel: steel Rs. 37,778 via UPI"
+      },
+      {
+        "at": "2026-11-29T14:39:34.914Z",
+        "user": "Gujju",
+        "action": "Quotation created",
+        "detail": "Karmoyog CHS Lts"
+      },
+      {
+        "at": "2026-11-29T14:17:47.004Z",
+        "user": "Gujju",
+        "action": "Site added",
+        "detail": "Karmoyog UG Tank"
+      },
+      {
+        "at": "2026-11-29T14:09:07.808Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "Roopam: Pipe and fittings Rs. 1,500 via Cash"
+      },
+      {
+        "at": "2026-11-29T14:09:01.766Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "Giri & Co: Stuttering Work Rs. 20,000 via Cash"
+      },
+      {
+        "at": "2026-11-29T14:08:53.118Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "Vitraj BuildCare: Chemical Admixture Rs. 3,000 via Cash"
+      },
+      {
+        "at": "2026-11-29T14:08:47.632Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "Roopam: Flickering Machine Rs. 550 via Cash"
+      },
+      {
+        "at": "2026-11-29T14:08:39.523Z",
+        "user": "Gujju",
+        "action": "Vendor payment",
+        "detail": "Vitraj BuildCare: Cement Admixture Rs. 250 via Cash"
+      },
+      {
+        "at": "2026-11-29T14:00:37.809Z",
+        "user": "Gujju",
+        "action": "Supervisor message read",
+        "detail": "Esmech Ground Floor: 0 labour, 0 material, 0 debris"
+      },
+      {
+        "at": "2026-11-28T20:01:06.682Z",
+        "user": "Gujju",
+        "action": "Site status changed",
+        "detail": "Esmech Chamber Work: Completed"
+      },
+      {
+        "at": "2026-11-28T19:59:52.615Z",
+        "user": "Gujju",
+        "action": "Site status changed",
+        "detail": "Esmech Chamber Work: Ongoing"
+      },
+      {
+        "at": "2026-11-28T19:56:56.118Z",
+        "user": "Gujju",
+        "action": "Site status changed",
+        "detail": "Esmech Chamber Work: Completed"
+      },
+      {
+        "at": "2026-11-28T19:56:52.535Z",
+        "user": "Gujju",
+        "action": "Site added",
+        "detail": "Esmech Chamber Work"
+      },
+      {
+        "at": "2026-11-28T08:46:47.928Z",
+        "user": "Gujju",
+        "action": "Site status changed",
+        "detail": "Esmech Terrace Tank Plastering: Completed"
+      },
+      {
+        "at": "2026-11-28T08:46:46.485Z",
+        "user": "Gujju",
+        "action": "Site status changed",
+        "detail": "Esmech Terrace Tank Plastering: Halted"
+      },
+      {
+        "at": "2026-11-28T08:46:15.846Z",
+        "user": "Gujju",
+        "action": "Bill created",
+        "detail": "B-9 / WO THANE/26-27/0002"
+      },
+      {
+        "at": "2026-11-28T08:45:20.507Z",
+        "user": "Gujju",
+        "action": "Bill created",
+        "detail": "B-8 / WO THANE/26-27/0001"
+      },
+      {
+        "at": "2026-11-28T08:43:26.998Z",
+        "user": "Gujju",
+        "action": "Bill deleted",
+        "detail": "B-7; 0 linked receipts removed"
+      },
+      {
+        "at": "2026-11-28T08:42:57.426Z",
+        "user": "Gujju",
+        "action": "Quotation edited",
+        "detail": "Q-1"
+      },
+      {
+        "at": "2026-11-18T12:09:07.664Z",
+        "user": "Gujju",
+        "action": "Bill created",
+        "detail": "B-7 / WO "
+      },
+      {
+        "at": "2026-11-18T12:07:32.346Z",
+        "user": "Gujju",
+        "action": "Quotation created",
+        "detail": "Esmech Equipment Pvt. Ltd.\t Plot No. A 254-259 & A-283, Road No. 30 A\t Wagle Industrial Estate\t Thane - 400604\t"
+      },
+      {
+        "at": "2026-11-11T12:24:03.504Z",
+        "user": "Gujju",
+        "action": "Site status changed",
+        "detail": "Esmech Ground Floor Toilet: Cancelled"
+      },
+      {
+        "at": "2026-11-10T14:04:03.745Z",
+        "user": "Gujju",
+        "action": "Quotation edited",
+        "detail": "Q-1"
+      },
+      {
+        "at": "2026-11-10T13:54:20.944Z",
+        "user": "Gujju",
+        "action": "Quotation created",
+        "detail": "Esmech Equipment Pvt. Ltd.\t\t\t\t\t Plot No. A 254-259 & A-283, Road No. 30 A\t\t\t\t\t Wagle Industrial Estate\t\t\t\t\t Thane - 400604\t\t\t\t\t"
+      },
+      {
+        "at": "2026-11-10T13:04:31.366Z",
+        "user": "Gujju",
+        "action": "Monthly performance deleted",
+        "detail": "November 2026"
+      },
+      {
+        "at": "2026-11-10T12:56:59.677Z",
+        "user": "Gujju",
+        "action": "Quotation deleted and quote numbers reordered",
+        "detail": "Deleted Q-1; remaining quotations renumbered; 1 linked bills and 2 receipts removed"
+      },
+      {
+        "at": "2026-11-07T21:08:38.822Z",
+        "user": "Gujju",
+        "action": "Payment received",
+        "detail": "B-6: 1500000"
+      },
+      {
+        "at": "2026-11-07T21:08:14.839Z",
+        "user": "Gujju",
+        "action": "Receipt edited",
+        "detail": "R-3"
+      },
+      {
+        "at": "2026-11-07T21:08:02.848Z",
+        "user": "Gujju",
+        "action": "Payment received",
+        "detail": "B-6: 110000"
+      },
+      {
+        "at": "2026-11-07T21:07:35.527Z",
+        "user": "Gujju",
+        "action": "Bill created",
+        "detail": "B-6 / WO "
+      },
+      {
+        "at": "2026-11-07T21:07:27.040Z",
+        "user": "Gujju",
+        "action": "Bill deleted",
+        "detail": "B-5; 1 linked receipts removed"
+      },
+      {
+        "at": "2026-11-07T21:01:33.021Z",
+        "user": "Gujju",
+        "action": "Monthly performance saved",
+        "detail": "November 2026"
+      },
+      {
+        "at": "2026-11-07T20:59:39.795Z",
+        "user": "Gujju",
+        "action": "Payment received",
+        "detail": "B-5: 1373255"
+      },
+      {
+        "at": "2026-11-07T20:56:56.475Z",
+        "user": "Gujju",
+        "action": "Bill created",
+        "detail": "B-5 / WO 696969"
+      },
+      {
+        "at": "2026-11-07T20:54:07.910Z",
+        "user": "Gujju",
+        "action": "Quotation edited",
+        "detail": "Q-1"
+      },
+      {
+        "at": "2026-11-07T20:53:46.241Z",
+        "user": "Gujju",
+        "action": "Quotation edited",
+        "detail": "Q-1"
+      },
+      {
+        "at": "2026-11-07T20:53:17.128Z",
+        "user": "Gujju",
+        "action": "Quotation deleted and quote numbers reordered",
+        "detail": "Deleted Q-1; remaining quotations renumbered; 0 linked bills and 0 receipts removed"
+      },
+      {
+        "at": "2026-11-07T20:53:07.062Z",
+        "user": "Gujju",
+        "action": "Quotation created",
+        "detail": "Respected  Sir,"
+      },
+      {
+        "at": "2026-11-07T20:52:12.185Z",
+        "user": "Gujju",
+        "action": "Bill deleted",
+        "detail": "B-3; 0 linked receipts removed"
+      },
+      {
+        "at": "2026-11-07T20:52:07.255Z",
+        "user": "Gujju",
+        "action": "Bill deleted",
+        "detail": "B-4; 0 linked receipts removed"
+      },
+      {
+        "at": "2026-11-07T20:51:28.801Z",
+        "user": "Gujju",
+        "action": "Bill imported",
+        "detail": "B-4 / WO "
+      },
+      {
+        "at": "2026-11-07T20:50:30.752Z",
+        "user": "Gujju",
+        "action": "Bill created",
+        "detail": "B-3 / WO "
+      },
+      {
+        "at": "2026-11-07T20:49:30.063Z",
+        "user": "Gujju",
+        "action": "Quotation deleted and quote numbers reordered",
+        "detail": "Deleted Q-3; remaining quotations renumbered; 0 linked bills and 0 receipts removed"
+      },
+      {
+        "at": "2026-11-07T20:44:35.971Z",
+        "user": "Gujju",
+        "action": "Quotation edited",
+        "detail": "Q-4"
+      },
+      {
+        "at": "2026-11-07T20:44:09.259Z",
+        "user": "Gujju",
+        "action": "Quotation created",
+        "detail": "Respected  Sir,"
+      },
+      {
+        "at": "2026-11-07T20:43:15.951Z",
+        "user": "Gujju",
+        "action": "Bill deleted",
+        "detail": "B-2; 0 linked receipts removed"
+      },
+      {
+        "at": "2026-11-07T20:42:28.185Z",
+        "user": "Gujju",
+        "action": "Bill created",
+        "detail": "B-2 / WO "
+      },
+      {
+        "at": "2026-11-07T20:37:53.306Z",
+        "user": "Gujju",
+        "action": "Quotation created",
+        "detail": "Esmech"
+      },
+      {
+        "at": "2026-11-07T14:10:44.608Z",
+        "user": "Gujju",
+        "action": "Quotation deleted",
+        "detail": "Q-2; 0 linked bills and 0 receipts removed"
+      },
+      {
+        "at": "2026-11-07T14:10:13.395Z",
+        "user": "Gujju",
+        "action": "Quotation edited",
+        "detail": "Q-2"
+      },
+      {
+        "at": "2026-11-07T14:09:44.147Z",
+        "user": "Gujju",
+        "action": "Quotation created",
+        "detail": "Esmech"
+      },
+      {
+        "at": "2026-11-07T14:06:34.862Z",
+        "user": "Gujju",
+        "action": "Quotation deleted",
+        "detail": "Q-1; 1 linked bills and 1 receipts removed"
+      },
+      {
+        "at": "2026-11-07T13:58:58.893Z",
+        "user": "Gujju",
+        "action": "User added",
+        "detail": "Gujju"
+      },
+      {
+        "at": "2026-11-07T13:38:43.712Z",
+        "user": "Administrator",
+        "action": "Bill edited",
+        "detail": "B-1"
+      },
+      {
+        "at": "2026-11-07T13:22:23.731Z",
+        "user": "Administrator",
+        "action": "Receipt edited",
+        "detail": "R-1"
+      },
+      {
+        "at": "2026-11-07T13:22:08.235Z",
+        "user": "Administrator",
+        "action": "Receipt edited",
+        "detail": "R-1"
+      },
+      {
+        "at": "2026-11-07T13:21:30.162Z",
+        "user": "Administrator",
+        "action": "Receipt edited",
+        "detail": "R-1"
+      },
+      {
+        "at": "2026-11-07T13:19:46.202Z",
+        "user": "Administrator",
+        "action": "Bill edited",
+        "detail": "B-1"
+      }
+    ],
+    "docFormats": [
+      {
+        "id": 1,
+        "name": "Nirappel Official Letterhead",
+        "locked": true
+      }
+    ],
+    "company": {
+      "name": "Nirappel Constructions",
+      "phone": "91-9820302907",
+      "email": "nirappelconstructions@gmail.com",
+      "address": "1205, Vishram Tower No. 2, Shree Nagar, Wagle Estate, Thane (W) - 400604",
+      "gstin": "",
+      "signatory": "Thomas D Nirappel"
+    },
+    "n": {
+      "q": 4,
+      "b": 11,
+      "r": 8,
+      "u": 45
+    },
+    "monthlyReviews": [],
+    "sites": [
+      {
+        "id": 1794316842263.4045,
+        "name": "Esmech Ground Floor",
+        "status": "Ongoing"
+      },
+      {
+        "id": 1794316842263.622,
+        "name": "Esmech Terrace Tank Plastering",
+        "status": "Completed"
+      },
+      {
+        "id": 1794319336963.5613,
+        "name": "Esmech Ground Floor Toilet",
+        "status": "Cancelled"
+      },
+      {
+        "id": 1795895812535.1013,
+        "name": "Esmech Chamber Work",
+        "status": "Completed"
+      },
+      {
+        "id": 1795961867004.45,
+        "name": "Karmoyog UG Tank",
+        "status": "Ongoing"
+      },
+      {
+        "id": 1796741519917.8547,
+        "name": "Threlek Site",
+        "status": "Ongoing"
+      },
+      {
+        "id": 1796904464149.92,
+        "name": "Therelek",
+        "status": "Ongoing"
+      }
+    ],
+    "materials": [
+      {
+        "id": 1794317697315.6284,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "kind": "received",
+        "name": "soling stone",
+        "qty": 6,
+        "unit": "brass",
+        "rate": 1800,
+        "date": "2026-11-09",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 9,
+        "vendor": "G M Traders",
+        "pays": [
+          {
+            "id": 1796618880326.305,
+            "amt": 10800,
+            "date": "2026-12-07",
+            "method": "Cash",
+            "ref": ""
+          }
+        ]
+      },
+      {
+        "id": 1794318104567.399,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "kind": "received",
+        "name": "cement",
+        "qty": 2,
+        "unit": "bags",
+        "rate": 400,
+        "date": "2026-11-10",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 12,
+        "vendor": "J C Traders",
+        "pays": [
+          {
+            "id": 1796050951414.309,
+            "amt": 800,
+            "date": "2026-11-30",
+            "method": "Cash",
+            "ref": "102"
+          }
+        ]
+      },
+      {
+        "id": 1794318104568.9863,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "kind": "received",
+        "name": "sand",
+        "qty": 25,
+        "unit": "bags",
+        "rate": 100,
+        "date": "2026-11-10",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 12,
+        "vendor": "J C Traders",
+        "pays": [
+          {
+            "id": 1796213560884.5315,
+            "amt": 2500,
+            "date": "2026-12-02",
+            "method": "Cash",
+            "ref": "115"
+          }
+        ]
+      },
+      {
+        "id": 1794510111477.9304,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "kind": "received",
+        "name": "cement",
+        "qty": 3,
+        "unit": "bag",
+        "rate": 400,
+        "date": "2026-11-12",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 16,
+        "vendor": "J C Traders",
+        "pays": [
+          {
+            "id": 1796213156489.2302,
+            "amt": 1200,
+            "date": "2026-12-02",
+            "method": "Cash",
+            "ref": "114"
+          }
+        ]
+      },
+      {
+        "id": 1794510111477.765,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "kind": "received",
+        "name": "sand",
+        "qty": 25,
+        "unit": "bag",
+        "rate": 100,
+        "date": "2026-11-12",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 16,
+        "vendor": "J C Traders",
+        "pays": [
+          {
+            "id": 1796050965904.9412,
+            "amt": 2500,
+            "date": "2026-11-30",
+            "method": "Cash",
+            "ref": "103"
+          }
+        ]
+      },
+      {
+        "id": 1794704085985.7214,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "kind": "received",
+        "name": "crush sand",
+        "qty": 2,
+        "unit": "brass",
+        "rate": 3800,
+        "date": "2026-11-14",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 19,
+        "vendor": "G M Traders",
+        "pays": [
+          {
+            "id": 1796618870987.6572,
+            "amt": 7600,
+            "date": "2026-12-07",
+            "method": "Cash",
+            "ref": ""
+          }
+        ]
+      },
+      {
+        "id": 1794704085985.8342,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "kind": "received",
+        "name": "matal stone",
+        "qty": 2,
+        "unit": "brass",
+        "rate": 3300,
+        "date": "2026-11-14",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 19,
+        "vendor": "G M Traders",
+        "pays": [
+          {
+            "id": 1796618874689.4268,
+            "amt": 6600,
+            "date": "2026-12-07",
+            "method": "Cash",
+            "ref": ""
+          }
+        ]
+      },
+      {
+        "id": 1794704085985.047,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "kind": "received",
+        "name": "cement",
+        "qty": 15,
+        "unit": "bag",
+        "rate": 400,
+        "date": "2026-11-14",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 19,
+        "vendor": "J C Traders",
+        "pays": [
+          {
+            "id": 1796050980125.7502,
+            "amt": 6000,
+            "date": "2026-11-30",
+            "method": "Cash",
+            "ref": "104"
+          }
+        ]
+      },
+      {
+        "id": 1794704085985.2773,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "kind": "received",
+        "name": "Chemical Admixture",
+        "qty": 1,
+        "unit": "Nos",
+        "rate": 3000,
+        "date": "2026-11-14",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 19,
+        "vendor": "Vitraj BuildCare",
+        "pays": [
+          {
+            "id": 1795961333118.7312,
+            "amt": 3000,
+            "date": "2026-11-29",
+            "method": "Cash",
+            "ref": ""
+          }
+        ]
+      },
+      {
+        "id": 1794704229116.4084,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "kind": "received",
+        "name": "Flickering Machine",
+        "qty": 1,
+        "unit": "Nos",
+        "rate": 550,
+        "date": "2026-11-14",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 20,
+        "vendor": "Roopam",
+        "pays": [
+          {
+            "id": 1795961327632.6096,
+            "amt": 550,
+            "date": "2026-11-29",
+            "method": "Cash",
+            "ref": ""
+          }
+        ]
+      },
+      {
+        "id": 1794704229116.0735,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "kind": "received",
+        "name": "Cement Admixture",
+        "qty": 10,
+        "unit": "Nos",
+        "rate": 25,
+        "date": "2026-11-14",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 20,
+        "vendor": "Vitraj BuildCare",
+        "pays": [
+          {
+            "id": 1795961319523.2627,
+            "amt": 250,
+            "date": "2026-11-29",
+            "method": "Cash",
+            "ref": ""
+          }
+        ]
+      },
+      {
+        "id": 1794770454133.8237,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "kind": "received",
+        "name": "Cement",
+        "qty": 1.5,
+        "unit": "Bags",
+        "rate": 400,
+        "date": "2026-11-15",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 21,
+        "vendor": "J C Traders",
+        "pays": [
+          {
+            "id": 1796050992480.4312,
+            "amt": 600,
+            "date": "2026-11-30",
+            "method": "Cash",
+            "ref": "105"
+          }
+        ]
+      },
+      {
+        "id": 1795895732223.7942,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "kind": "received",
+        "name": "metal",
+        "qty": 2,
+        "unit": "brass",
+        "rate": 3300,
+        "date": "2026-11-28",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 25,
+        "vendor": "G M Traders",
+        "pays": [
+          {
+            "id": 1796618862663.4045,
+            "amt": 6600,
+            "date": "2026-12-07",
+            "method": "Cash",
+            "ref": ""
+          }
+        ]
+      },
+      {
+        "id": 1795895732223.7988,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "kind": "received",
+        "name": "crush sand",
+        "qty": 2,
+        "unit": "brass",
+        "rate": 3800,
+        "date": "2026-11-28",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 25,
+        "vendor": "G M Traders",
+        "pays": [
+          {
+            "id": 1796618866886.426,
+            "amt": 7600,
+            "date": "2026-12-07",
+            "method": "Cash",
+            "ref": ""
+          }
+        ]
+      },
+      {
+        "id": 1795895732223.1829,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "kind": "received",
+        "name": "cement",
+        "qty": 15,
+        "unit": "bag",
+        "rate": 400,
+        "date": "2026-11-28",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 25,
+        "vendor": "J C Traders",
+        "pays": [
+          {
+            "id": 1796213115722.1956,
+            "amt": 6000,
+            "date": "2026-12-02",
+            "method": "Cash",
+            "ref": "111"
+          }
+        ]
+      },
+      {
+        "id": 1795895732223.1326,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "kind": "received",
+        "name": "steel",
+        "qty": 470,
+        "unit": "kg",
+        "rate": 80.378,
+        "date": "2026-11-28",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 25,
+        "vendor": "Hindustan Steel",
+        "pays": [
+          {
+            "id": 1795985967812.6335,
+            "amt": 37778,
+            "date": "2026-11-29",
+            "method": "UPI",
+            "ref": "632808698328"
+          }
+        ]
+      },
+      {
+        "id": 1795895732223.974,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "kind": "received",
+        "name": "Stuttering Work",
+        "qty": 1,
+        "unit": "no",
+        "rate": 20000,
+        "date": "2026-11-28",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 25,
+        "vendor": "Giri & Co",
+        "pays": [
+          {
+            "id": 1795961341766.5498,
+            "amt": 20000,
+            "date": "2026-11-29",
+            "method": "Cash",
+            "ref": ""
+          }
+        ]
+      },
+      {
+        "id": 1795895962102.5813,
+        "siteId": 1795895812535.1013,
+        "site": "Esmech Chamber Work",
+        "kind": "received",
+        "name": "Pipe and fittings",
+        "qty": 1,
+        "unit": "nos",
+        "rate": 2900,
+        "date": "2026-11-23",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 26,
+        "vendor": "Roopam",
+        "pays": [
+          {
+            "id": 1795961347808.0566,
+            "amt": 1500,
+            "date": "2026-11-29",
+            "method": "Cash",
+            "ref": ""
+          },
+          {
+            "id": 1796383469439.0002,
+            "amt": 1400,
+            "date": "2026-12-04",
+            "method": "Cash",
+            "ref": ""
+          }
+        ]
+      },
+      {
+        "id": 1795895962102.0618,
+        "siteId": 1795895812535.1013,
+        "site": "Esmech Chamber Work",
+        "kind": "received",
+        "name": "cement",
+        "qty": 1,
+        "unit": "bag",
+        "rate": 950,
+        "date": "2026-11-23",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 26,
+        "vendor": "J C Traders",
+        "pays": [
+          {
+            "id": 1796213134490.4785,
+            "amt": 400,
+            "date": "2026-12-02",
+            "method": "Cash",
+            "ref": "113"
+          },
+          {
+            "id": 1796383683943.3787,
+            "amt": 550,
+            "date": "2026-12-04",
+            "method": "Cash",
+            "ref": ""
+          }
+        ]
+      },
+      {
+        "id": 1795895962102.526,
+        "siteId": 1795895812535.1013,
+        "site": "Esmech Chamber Work",
+        "kind": "received",
+        "name": "sand",
+        "qty": 7,
+        "unit": "bags",
+        "rate": 110,
+        "date": "2026-11-23",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 26,
+        "vendor": "J C Traders",
+        "pays": [
+          {
+            "id": 1796213126335.9543,
+            "amt": 770,
+            "date": "2026-12-02",
+            "method": "Cash",
+            "ref": "112"
+          }
+        ]
+      },
+      {
+        "id": 1796213300031.6423,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "kind": "received",
+        "name": "Bricks",
+        "qty": 1000,
+        "unit": "Nos",
+        "rate": 16,
+        "date": "2026-12-02",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 30,
+        "pays": [
+          {
+            "id": 1796213431384.7222,
+            "amt": 16000,
+            "date": "2026-12-02",
+            "method": "UPI",
+            "ref": "K811T1796209807e888306aaf154a5f9ad4"
+          }
+        ],
+        "vendor": "J C Traders"
+      },
+      {
+        "id": 1796618453477.689,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "kind": "received",
+        "name": "Giri and Shuttering Team",
+        "qty": 1,
+        "unit": "Nos",
+        "rate": 10000,
+        "date": "2026-12-05",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 36,
+        "vendor": "Giri & Co",
+        "pays": [
+          {
+            "id": 1796618853902.8188,
+            "amt": 10000,
+            "date": "2026-12-07",
+            "method": "Cash",
+            "ref": ""
+          }
+        ]
+      },
+      {
+        "id": 1796618816757.9956,
+        "siteId": 1795961867004.45,
+        "site": "Karmoyog UG Tank",
+        "kind": "received",
+        "name": "Crushed Sand",
+        "qty": 1,
+        "unit": "Brass",
+        "rate": 3800,
+        "date": "2026-12-07",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 37,
+        "vendor": "G M Traders",
+        "pays": [
+          {
+            "id": 1796618849236.7107,
+            "amt": 3800,
+            "date": "2026-12-07",
+            "method": "Cash",
+            "ref": ""
+          }
+        ],
+        "orderSkip": true
+      },
+      {
+        "id": 1796740923859.1316,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "kind": "received",
+        "name": "Bricks",
+        "qty": 400,
+        "unit": "nos",
+        "rate": 10,
+        "date": "2026-12-08",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 40,
+        "vendor": "J C Traders",
+        "pays": [
+          {
+            "id": 1796740984096.9194,
+            "amt": 4000,
+            "date": "2026-12-08",
+            "method": "Cash",
+            "ref": ""
+          }
+        ]
+      },
+      {
+        "id": 1796741772150.491,
+        "siteId": 1796741519917.8547,
+        "site": "Threlek Site",
+        "kind": "received",
+        "name": "Bricks",
+        "qty": 400,
+        "unit": "Nos",
+        "rate": 10,
+        "date": "2026-12-08",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 41,
+        "vendor": "J C Traders",
+        "pays": [
+          {
+            "id": 1796904201384.096,
+            "amt": 4000,
+            "date": "2026-12-10",
+            "method": "Cash",
+            "ref": ""
+          }
+        ]
+      },
+      {
+        "id": 1796904464149.9292,
+        "siteId": 1796904464149.92,
+        "site": "Therelek",
+        "kind": "received",
+        "name": "Bamboo scaffolding x",
+        "qty": 500,
+        "unit": "Nos",
+        "rate": 9,
+        "date": "2026-12-10",
+        "notes": "From supervisor message",
+        "sourceUpdateId": 45,
+        "vendor": "Kismat Ali Timber Mart",
+        "pays": [
+          {
+            "id": 1796904678334.8022,
+            "amt": 4500,
+            "date": "2026-12-10",
+            "method": "Cash",
+            "ref": "680"
+          }
+        ]
+      }
+    ],
+    "labourLogs": [
+      {
+        "id": 1794316842265.5903,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-07",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 1000,
+        "sourceUpdateId": 1
+      },
+      {
+        "id": 1794317697315.5505,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-09",
+        "trade": "Helper",
+        "count": 4,
+        "wage": 1000,
+        "sourceUpdateId": 9
+      },
+      {
+        "id": 1794317909865.42,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-10",
+        "trade": "Helper",
+        "count": 5,
+        "wage": 1000,
+        "sourceUpdateId": 11
+      },
+      {
+        "id": 1794318104567.4702,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-10",
+        "trade": "Helper",
+        "count": 1,
+        "wage": 1000,
+        "sourceUpdateId": 12
+      },
+      {
+        "id": 1794399891992.502,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-11",
+        "trade": "Helper",
+        "count": 3,
+        "wage": 1000,
+        "sourceUpdateId": 13
+      },
+      {
+        "id": 1794399984752.6208,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-11",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 1000,
+        "sourceUpdateId": 14
+      },
+      {
+        "id": 1794399984752.9927,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-11",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 2000,
+        "sourceUpdateId": 14
+      },
+      {
+        "id": 1794509976687.2803,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-12",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 1000,
+        "sourceUpdateId": 15
+      },
+      {
+        "id": 1794510111477.6792,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-12",
+        "trade": "Helper",
+        "count": 4,
+        "wage": 1000,
+        "sourceUpdateId": 16
+      },
+      {
+        "id": 1794510111477.8074,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-12",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 2000,
+        "sourceUpdateId": 16
+      },
+      {
+        "id": 1794703878944.2563,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-13",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 1000,
+        "sourceUpdateId": 17
+      },
+      {
+        "id": 1794703969904.9558,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-13",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 1000,
+        "sourceUpdateId": 18
+      },
+      {
+        "id": 1794703969904.2207,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-13",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 2000,
+        "sourceUpdateId": 18
+      },
+      {
+        "id": 1794704085984.0242,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-14",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 1000,
+        "sourceUpdateId": 19
+      },
+      {
+        "id": 1794704229115.7468,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-14",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 1000,
+        "sourceUpdateId": 20
+      },
+      {
+        "id": 1794770454132.2715,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-15",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 1000,
+        "sourceUpdateId": 21
+      },
+      {
+        "id": 1794770454132.3123,
+        "siteId": 1794316842263.622,
+        "site": "Esmech Terrace Tank Plastering",
+        "date": "2026-11-15",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 2000,
+        "sourceUpdateId": 21
+      },
+      {
+        "id": 1794770500375.5088,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-15",
+        "trade": "Helper",
+        "count": 6,
+        "wage": 1000,
+        "sourceUpdateId": 22
+      },
+      {
+        "id": 1795895732222.292,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-28",
+        "trade": "Helper",
+        "count": 7,
+        "wage": 1000,
+        "sourceUpdateId": 25
+      },
+      {
+        "id": 1795895962102.0386,
+        "siteId": 1795895812535.1013,
+        "site": "Esmech Chamber Work",
+        "date": "2026-11-23",
+        "trade": "Helper",
+        "count": 4,
+        "wage": 1000,
+        "sourceUpdateId": 26
+      },
+      {
+        "id": 1795895962102.0132,
+        "siteId": 1795895812535.1013,
+        "site": "Esmech Chamber Work",
+        "date": "2026-11-23",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 2000,
+        "sourceUpdateId": 26
+      },
+      {
+        "id": 1795961027552.243,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-29",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 1000,
+        "sourceUpdateId": 28
+      },
+      {
+        "id": 1795961027552.9167,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-29",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 2000,
+        "sourceUpdateId": 28
+      },
+      {
+        "id": 1795962076768.869,
+        "siteId": 1795961867004.45,
+        "site": "Karmoyog UG Tank",
+        "date": "2026-11-29",
+        "trade": "Helper",
+        "count": 8,
+        "wage": 1000,
+        "sourceUpdateId": 29
+      },
+      {
+        "id": 1796213300031.1685,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-02",
+        "trade": "Helper",
+        "count": 3,
+        "wage": 1000,
+        "sourceUpdateId": 30
+      },
+      {
+        "id": 1796414316322.7346,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-03",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 1000,
+        "sourceUpdateId": 32
+      },
+      {
+        "id": 1796414316322.792,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-03",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 2000,
+        "sourceUpdateId": 32
+      },
+      {
+        "id": 1796414510875.222,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-04",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 1000,
+        "sourceUpdateId": 33
+      },
+      {
+        "id": 1796414510875.9048,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-04",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 2000,
+        "sourceUpdateId": 33
+      },
+      {
+        "id": 1796618302211.7874,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-04",
+        "trade": "Helper",
+        "count": 3,
+        "wage": 1000,
+        "sourceUpdateId": 34
+      },
+      {
+        "id": 1796618453477.0352,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-05",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 1000,
+        "sourceUpdateId": 36
+      },
+      {
+        "id": 1796618453477.2324,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-05",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 2000,
+        "sourceUpdateId": 36
+      },
+      {
+        "id": 1796661810456.919,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-06",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 1000,
+        "sourceUpdateId": 38
+      },
+      {
+        "id": 1796661866602.7205,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-07",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 1000,
+        "sourceUpdateId": 39
+      },
+      {
+        "id": 1796661866602.4849,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-07",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 2000,
+        "sourceUpdateId": 39
+      },
+      {
+        "id": 1796740923859.8965,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-08",
+        "trade": "Helper",
+        "count": 2,
+        "wage": 900,
+        "sourceUpdateId": 40
+      },
+      {
+        "id": 1796740923859.576,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-08",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 1300,
+        "sourceUpdateId": 40
+      },
+      {
+        "id": 1796741772150.9153,
+        "siteId": 1796741519917.8547,
+        "site": "Threlek Site",
+        "date": "2026-12-08",
+        "trade": "Helper",
+        "count": 3,
+        "wage": 1000,
+        "sourceUpdateId": 41
+      },
+      {
+        "id": 1796741772150.4634,
+        "siteId": 1796741519917.8547,
+        "site": "Threlek Site",
+        "date": "2026-12-08",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 2000,
+        "sourceUpdateId": 41
+      },
+      {
+        "id": 1796904059669.5176,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-09",
+        "trade": "Labourers",
+        "count": 5,
+        "wage": 950,
+        "sourceUpdateId": 42
+      },
+      {
+        "id": 1796904059669.525,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-09",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 1300,
+        "sourceUpdateId": 42
+      },
+      {
+        "id": 1796904158668.7317,
+        "siteId": 1796741519917.8547,
+        "site": "Threlek Site",
+        "date": "2026-12-09",
+        "trade": "Labourers",
+        "count": 3,
+        "wage": 2000,
+        "sourceUpdateId": 43
+      },
+      {
+        "id": 1796904158668.7107,
+        "siteId": 1796741519917.8547,
+        "site": "Threlek Site",
+        "date": "2026-12-09",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 1000,
+        "sourceUpdateId": 43
+      },
+      {
+        "id": 1796904385921.9514,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-12-10",
+        "trade": "Labourers",
+        "count": 1,
+        "wage": 1000,
+        "sourceUpdateId": 44
+      },
+      {
+        "id": 1796904464149.5525,
+        "siteId": 1796904464149.92,
+        "site": "Therelek",
+        "date": "2026-12-10",
+        "trade": "Mason",
+        "count": 1,
+        "wage": 2000,
+        "sourceUpdateId": 45
+      },
+      {
+        "id": 1796904464149.6238,
+        "siteId": 1796904464149.92,
+        "site": "Therelek",
+        "date": "2026-12-10",
+        "trade": "Helper",
+        "count": 1,
+        "wage": 1000,
+        "sourceUpdateId": 45
+      }
+    ],
+    "debrisOut": [
+      {
+        "id": 1794317909865.016,
+        "siteId": 1794316842263.4045,
+        "site": "Esmech Ground Floor",
+        "date": "2026-11-10",
+        "name": "Rubble",
+        "qty": 1,
+        "unit": "trucks",
+        "sourceUpdateId": 11,
+        "cost": 3000
+      },
+      {
+        "id": 1796213486967.6035,
+        "siteId": 1795961867004.45,
+        "site": "Karmoyog UG Tank",
+        "date": "2026-12-02",
+        "name": "Rubble",
+        "qty": 1,
+        "unit": "trucks",
+        "sourceUpdateId": 31,
+        "cost": 3000
+      }
+    ],
+    "headRates": [
+      {
+        "id": 1794319336965.6946,
+        "key": "quote|complete civil construction work (excavation to plastering)\ncomplete civil construction work charged on built-up area in sq. ft. as one head, including demolition of existing structure and removal of the broken tie beam for recasting, excavation up to hard strata, soling & pcc (m7.5) base / plinth, footings, tie beams and 125 mm thick slab cast together, m30 grade concrete casting of plinth, columns & beams with steel reinforcement and casting labour, brickwork in 9\" and 6\" brick walls with labour, internal & external plastering with labour, and shifting of debris / rubbish from site, all complete.|sq. ft.",
+        "kind": "quote",
+        "name": "COMPLETE CIVIL CONSTRUCTION WORK (EXCAVATION TO PLASTERING)\nComplete civil construction work charged on built-up area in sq. ft. as one head, including demolition of existing structure and removal of the broken tie beam for recasting, excavation up to hard strata, soling & PCC (M7.5) base / plinth, footings, tie beams and 125 mm thick slab cast together, M30 grade concrete casting of plinth, columns & beams with steel reinforcement and casting labour, brickwork in 9\" and 6\" brick walls with labour, internal & external plastering with labour, and shifting of debris / rubbish from site, all complete.",
+        "unit": "SQ. FT.",
+        "limit": 2175,
+        "source": "Quotation cost"
+      },
+      {
+        "id": 1794319336965.2131,
+        "key": "quote|wall tiles\nproviding & fixing tiles on walls with labour, basic rate of tile considered rs. 45/- per sq. ft.; any difference in tile rate shall be charged extra / adjusted as per actual.|sq. ft.",
+        "kind": "quote",
+        "name": "WALL TILES\nProviding & fixing tiles on walls with labour, basic rate of tile considered Rs. 45/- per sq. ft.; any difference in tile rate shall be charged extra / adjusted as per actual.",
+        "unit": "SQ. FT.",
+        "limit": 93.75,
+        "source": "Quotation cost"
+      },
+      {
+        "id": 1794319336965.6406,
+        "key": "quote|granite patti - main door\nproviding & fixing granite patti at main door including labour, cutting, polishing and fixing, all complete.                                                                                                                                                              granite costing upto rs.200 per sq.ft|r. ft.",
+        "kind": "quote",
+        "name": "GRANITE PATTI - MAIN DOOR\nProviding & fixing granite patti at main door including labour, cutting, polishing and fixing, all complete.                                                                                                                                                              Granite costing upto Rs.200 per Sq.Ft",
+        "unit": "R. FT.",
+        "limit": 300,
+        "source": "Quotation cost"
+      },
+      {
+        "id": 1794319336965.5913,
+        "key": "quote|marble patti for windows\nproviding & fixing marble patti for windows including labour, cutting, polishing and fixing, all complete.                                                                                                                                                                            green marble to be fixed costing upto rs.75 per sq.ft|r. ft.",
+        "kind": "quote",
+        "name": "MARBLE PATTI FOR WINDOWS\nProviding & fixing marble patti for windows including labour, cutting, polishing and fixing, all complete.                                                                                                                                                                            Green Marble to be fixed costing upto Rs.75 per Sq.Ft",
+        "unit": "R. FT.",
+        "limit": 112.5,
+        "source": "Quotation cost"
+      },
+      {
+        "id": 1794319336965.7595,
+        "key": "quote|flooring\nproviding & laying flooring including labour, bedding and finishing, all complete.|sq. ft.",
+        "kind": "quote",
+        "name": "FLOORING\nProviding & laying flooring including labour, bedding and finishing, all complete.",
+        "unit": "SQ. FT.",
+        "limit": 112.5,
+        "source": "Quotation cost"
+      },
+      {
+        "id": 1794319336965.4878,
+        "key": "quote|debri removal\nproviding & laying flooring including labour, bedding and finishing, all complete.|trips",
+        "kind": "quote",
+        "name": "DEBRI REMOVAL\nProviding & laying flooring including labour, bedding and finishing, all complete.",
+        "unit": "TRIPS",
+        "limit": 2625,
+        "source": "Quotation cost"
+      },
+      {
+        "id": 1794319405486.588,
+        "key": "material|soling stone|brass",
+        "kind": "material",
+        "name": "soling stone",
+        "unit": "brass",
+        "limit": 6000,
+        "source": "User-set limit"
+      },
+      {
+        "id": 1794319408870.8127,
+        "key": "material|cement|bags",
+        "kind": "material",
+        "name": "cement",
+        "unit": "bags",
+        "limit": 400,
+        "source": "User-set limit"
+      },
+      {
+        "id": 1794319411769.3232,
+        "key": "material|sand|bags",
+        "kind": "material",
+        "name": "sand",
+        "unit": "bags",
+        "limit": 110,
+        "source": "User-set limit"
+      },
+      {
+        "id": 1794319414681.8735,
+        "key": "labour|helper|person/day",
+        "kind": "labour",
+        "name": "Helper",
+        "unit": "person/day",
+        "limit": 1100,
+        "source": "User-set limit"
+      },
+      {
+        "id": 1794400006868.0115,
+        "key": "labour|mason|person/day",
+        "kind": "labour",
+        "name": "Mason",
+        "unit": "person/day",
+        "limit": 2500,
+        "source": "User-set limit"
+      },
+      {
+        "id": 1794510160882.3047,
+        "key": "material|cement|bag",
+        "kind": "material",
+        "name": "cement",
+        "unit": "bag",
+        "limit": 400,
+        "source": "User-set limit"
+      },
+      {
+        "id": 1794510163069.3428,
+        "key": "material|sand|bag",
+        "kind": "material",
+        "name": "sand",
+        "unit": "bag",
+        "limit": 110,
+        "source": "User-set limit"
+      },
+      {
+        "id": 1794704244876.6968,
+        "key": "material|cement admixture|nos",
+        "kind": "material",
+        "name": "Cement Admixture",
+        "unit": "Nos",
+        "limit": 25,
+        "source": "User-set limit"
+      },
+      {
+        "id": 1794704248965.9624,
+        "key": "material|flickering machine|nos",
+        "kind": "material",
+        "name": "Flickering Machine",
+        "unit": "Nos",
+        "limit": 550,
+        "source": "User-set limit"
+      },
+      {
+        "id": 1794704252435.063,
+        "key": "material|chemical admixture|nos",
+        "kind": "material",
+        "name": "Chemical Admixture",
+        "unit": "Nos",
+        "limit": 3000,
+        "source": "User-set limit"
+      },
+      {
+        "id": 1794704261475.9683,
+        "key": "material|matal stone|brass",
+        "kind": "material",
+        "name": "matal stone",
+        "unit": "brass",
+        "limit": 4000,
+        "source": "User-set limit"
+      },
+      {
+        "id": 1794704263953.8367,
+        "key": "material|crush sand|brass",
+        "kind": "material",
+        "name": "crush sand",
+        "unit": "brass",
+        "limit": 4000,
+        "source": "User-set limit"
+      }
+    ],
+    "perf": {
+      "site": "1794316842263.4045",
+      "overhead": 5,
+      "machinery": 2
+    },
+    "sched": {
+      "site": "1794316842263.4045",
+      "plans": {
+        "1:0": {
+          "start": "2026-10-22",
+          "end": "2026-12-13",
+          "done": "154"
+        },
+        "1:1": {
+          "start": "2026-12-14",
+          "end": "2026-12-22"
+        },
+        "1:2": {
+          "start": "2026-12-14",
+          "end": "2026-12-23"
+        },
+        "1:3": {
+          "start": "2026-12-14",
+          "end": "2026-12-24"
+        },
+        "1:4": {
+          "start": "2026-12-14",
+          "end": "2026-12-27"
+        },
+        "1:5": {
+          "start": "2026-10-22",
+          "end": "2026-12-29",
+          "done": "010"
+        },
+        "3:0": {
+          "start": "2026-11-27",
+          "end": "2026-12-10",
+          "done": "1500"
+        },
+        "3:1": {
+          "start": "2026-12-11",
+          "end": "2026-12-11"
+        }
+      },
+      "assign": {
+        "9|1": "1:0",
+        "1|1": "1:0"
+      }
+    },
+    "cart": [],
+    "orders": [],
+    "vendors": [
+      {
+        "name": "J C Traders",
+        "phone": "",
+        "address": "",
+        "gstin": ""
+      },
+      {
+        "name": "G M Traders",
+        "phone": "",
+        "address": "",
+        "gstin": ""
+      }
+    ],
+    "calcs": [],
+    "poSeq": {
+      "26-27": 3
+    },
+    "ordSite": "1795961867004.45",
+    "ordAll": true
+  }
+}
